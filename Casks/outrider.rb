@@ -4,21 +4,21 @@ cask "outrider" do
 
   on_macos do
     on_arm do
-      sha256 "7452fa7d1a06ab7ad60b747c3a2a82bd6603da0643964474ac63f6066479fe40"
+      sha256 "9ad6e2ac19d981be28c9c705817c4ea486a4702f4705480e99b26db31ffbfa22"
       url "https://github.com/appetizers-io/outrider/releases/download/v#{version}/outrider_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2aeda6ae3c65e5807283785e810bcc0725b752785e6516357af3035372ac212d"
+      sha256 "e740ff7539bbcc83a366903dc04158e5c6e1679b8de7520f6f1f6faa35817b20"
       url "https://github.com/appetizers-io/outrider/releases/download/v#{version}/outrider_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a424da6e604fb1a04a5e01a50390d861adfbe76a42fc7283f7afac40ab9addd5"
+      sha256 "8a29355201c8dab9339a40fc0430f917c8627f0243cb87c3ca611df79e380933"
       url "https://github.com/appetizers-io/outrider/releases/download/v#{version}/outrider_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "75cf573c877179b35417a68ec30817a6fdd5ab8b8092d83047956465f7be6950"
+      sha256 "6aaf00a5eefa7e13648f3573c4dad22c065dc2f8069dedce5c7d3ac07e9884df"
       url "https://github.com/appetizers-io/outrider/releases/download/v#{version}/outrider_#{version}_linux_amd64.tar.gz"
     end
   end
